@@ -2,7 +2,10 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="google-site-verification" content="eIJmW5WYCM7JH5YJo9nsstG0xc7DVq8BFkNyaaIqYNM" />
+    <meta
+      name="google-site-verification"
+      content="eIJmW5WYCM7JH5YJo9nsstG0xc7DVq8BFkNyaaIqYNM"
+    />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <title>KaamKit — Every small task, one simple place.</title>
@@ -14,13 +17,20 @@
     <script>
       (function () {
         try {
-          var saved = localStorage.getItem('kaamkit_theme');
-          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
-          var theme = saved === 'dark' || saved === 'light' ? saved : prefersDark ? 'dark' : 'light';
-          if (theme === 'dark') {
-            document.documentElement.classList.add('dark');
+          var saved = localStorage.getItem("kaamkit_theme");
+          var prefersDark =
+            window.matchMedia &&
+            window.matchMedia("(prefers-color-scheme: dark)").matches;
+          var theme =
+            saved === "dark" || saved === "light"
+              ? saved
+              : prefersDark
+                ? "dark"
+                : "light";
+          if (theme === "dark") {
+            document.documentElement.classList.add("dark");
             var meta = document.querySelector('meta[name="theme-color"]');
-            if (meta) meta.setAttribute('content', '#0B1120');
+            if (meta) meta.setAttribute("content", "#0B1120");
           }
         } catch (e) {}
       })();
@@ -32,7 +42,9 @@
       rel="stylesheet"
     />
   </head>
-  <body class="bg-page text-ink antialiased selection:bg-brand-100 selection:text-brand-800">
+  <body
+    class="bg-page text-ink antialiased selection:bg-brand-100 selection:text-brand-800"
+  >
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>

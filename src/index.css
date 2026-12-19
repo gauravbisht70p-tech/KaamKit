@@ -5,45 +5,50 @@
 @layer base {
   :root {
     color-scheme: light;
+
     /* Light Mode Semantic Color System */
-    --color-page: 255 255 255;          /* #FFFFFF */
-    --color-card: 255 255 255;          /* #FFFFFF */
-    --color-surface: 248 250 252;       /* #F8FAFC */
+    --color-page: 255 255 255;
+    --color-card: 255 255 255;
+    --color-surface: 248 250 252;
 
-    --color-ink: 15 23 42;              /* #0F172A - Primary text */
-    --color-body: 51 65 85;             /* #334155 - Body text */
-    --color-muted: 71 85 105;           /* #475569 - Secondary text */
-    --color-placeholder: 100 116 139;   /* #64748B - Placeholder text */
+    --color-ink: 15 23 42;
+    --color-body: 51 65 85;
+    --color-muted: 71 85 105;
+    --color-placeholder: 100 116 139;
 
-    --color-line: 203 213 225;          /* #CBD5E1 - Visible borders */
-    --color-line-subtle: 226 232 240;   /* #E2E8F0 - Subtle dividers */
+    --color-line: 203 213 225;
+    --color-line-subtle: 226 232 240;
 
-    --color-brand-50: 239 246 255;      /* #EFF6FF */
-    --color-brand-100: 219 234 254;     /* #DBEAFE */
-    --color-brand-200: 191 219 254;     /* #BFDBFE */
-    --color-brand-300: 147 197 253;     /* #93C5FD */
-    --color-brand-800: 30 64 175;       /* #1E40AF */
-    --color-brand-900: 30 58 138;       /* #1E3A8A */
+    --color-brand-50: 239 246 255;
+    --color-brand-100: 219 234 254;
+    --color-brand-200: 191 219 254;
+    --color-brand-300: 147 197 253;
+    --color-brand-800: 30 64 175;
+    --color-brand-900: 30 58 138;
 
     --shadow-subtle: 0 1px 2px 0 rgba(15, 23, 42, 0.06);
-    --shadow-card: 0 4px 12px -2px rgba(15, 23, 42, 0.08), 0 1px 3px 0 rgba(15, 23, 42, 0.06);
-    --shadow-search: 0 6px 18px -6px rgba(15, 23, 42, 0.12), 0 2px 4px -1px rgba(15, 23, 42, 0.06);
+    --shadow-card:
+      0 4px 12px -2px rgba(15, 23, 42, 0.08), 0 1px 3px 0 rgba(15, 23, 42, 0.06);
+    --shadow-search:
+      0 6px 18px -6px rgba(15, 23, 42, 0.12),
+      0 2px 4px -1px rgba(15, 23, 42, 0.06);
   }
 
   .dark {
     color-scheme: dark;
-    /* Dark Mode Semantic Color System (preserved independently) */
-    --color-page: 11 17 32;             /* #0B1120 */
-    --color-card: 17 25 42;             /* #11192A */
-    --color-surface: 20 30 50;          /* #141E32 */
 
-    --color-ink: 241 245 249;           /* #F1F5F9 */
-    --color-body: 203 213 225;          /* #CBD5E1 */
-    --color-muted: 148 163 184;         /* #94A3B8 */
-    --color-placeholder: 148 163 184;   /* #94A3B8 */
+    /* Dark Mode Semantic Color System */
+    --color-page: 11 17 32;
+    --color-card: 17 25 42;
+    --color-surface: 20 30 50;
 
-    --color-line: 51 65 85;             /* #334155 */
-    --color-line-subtle: 38 51 74;      /* #26334A */
+    --color-ink: 241 245 249;
+    --color-body: 203 213 225;
+    --color-muted: 148 163 184;
+    --color-placeholder: 148 163 184;
+
+    --color-line: 51 65 85;
+    --color-line-subtle: 38 51 74;
 
     --color-brand-50: 23 37 64;
     --color-brand-100: 30 52 92;
@@ -53,23 +58,58 @@
     --color-brand-900: 219 234 254;
 
     --shadow-subtle: 0 1px 2px 0 rgba(2, 6, 23, 0.4);
-    --shadow-card: 0 4px 12px -2px rgba(2, 6, 23, 0.5), 0 1px 3px 0 rgba(2, 6, 23, 0.35);
-    --shadow-search: 0 8px 22px -6px rgba(2, 6, 23, 0.6), 0 2px 4px 0 rgba(2, 6, 23, 0.4);
+    --shadow-card:
+      0 4px 12px -2px rgba(2, 6, 23, 0.5), 0 1px 3px 0 rgba(2, 6, 23, 0.35);
+    --shadow-search:
+      0 8px 22px -6px rgba(2, 6, 23, 0.6), 0 2px 4px 0 rgba(2, 6, 23, 0.4);
   }
 
   html {
     scroll-behavior: smooth;
     overflow-x: hidden;
+    font-size: 16px;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
 
   body {
-    font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-family:
+      Inter,
+      ui-sans-serif,
+      system-ui,
+      -apple-system,
+      BlinkMacSystemFont,
+      "Segoe UI",
+      Roboto,
+      sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
     background-color: rgb(var(--color-page));
     color: rgb(var(--color-ink));
     overflow-x: hidden;
-    transition: background-color 180ms ease, color 180ms ease;
+    transition:
+      background-color 180ms ease,
+      color 180ms ease;
+  }
+
+  h1 {
+    font-size: clamp(2rem, 4vw, 2.75rem);
+    line-height: 1.2;
+    font-weight: 700;
+    letter-spacing: -0.035em;
+  }
+
+  h2 {
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    line-height: 1.3;
+    font-weight: 700;
+    letter-spacing: -0.025em;
+  }
+
+  h3 {
+    font-size: 1.25rem;
+    line-height: 1.4;
+    font-weight: 600;
   }
 
   *:focus-visible {
@@ -79,6 +119,20 @@
 
   .dark *:focus-visible {
     outline-color: #60a5fa;
+  }
+
+  @media (max-width: 640px) {
+    html {
+      font-size: 16px;
+    }
+
+    h1 {
+      font-size: clamp(1.85rem, 7vw, 2.25rem);
+    }
+
+    h2 {
+      font-size: clamp(1.4rem, 5vw, 1.75rem);
+    }
   }
 
   @media (prefers-reduced-motion: reduce) {
@@ -96,7 +150,8 @@
   }
 }
 
-/* Light-mode safety upgrades for literal utility classes inside tool files */
+/* Light Mode Placeholder and Text Contrast */
+
 :root .placeholder\:text-slate-400::placeholder {
   color: rgb(var(--color-placeholder));
 }
@@ -105,7 +160,8 @@
   color: rgb(var(--color-muted));
 }
 
-/* Dark-mode compatibility for literal utility classes inside tool workspaces */
+/* Dark Mode Compatibility */
+
 .dark .bg-white {
   background-color: rgb(var(--color-card));
 }
@@ -212,55 +268,68 @@
   color: #ffffff;
 }
 
-/* Native inputs contrast & cursor */
-input[type='range'] {
+/* Native Inputs */
+
+input[type="range"] {
   cursor: pointer;
 }
 
-input[type='checkbox'] {
+input[type="checkbox"] {
   border-color: rgb(var(--color-line));
 }
 
 @layer components {
+  /* Page Container */
+
   .container-page {
     @apply mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8;
   }
+
+  /* Accessibility */
 
   .skip-link {
     @apply sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-lg focus:bg-brand-600 focus:px-4 focus:py-2.5 focus:text-sm focus:font-semibold focus:text-white focus:shadow-card;
   }
 
+  /* Buttons */
+
   .btn-primary {
-    @apply inline-flex h-10 items-center justify-center gap-2 rounded-lg bg-brand-600 px-4 text-sm font-semibold text-white shadow-subtle transition-all duration-150 hover:bg-brand-700 active:translate-y-[0.5px] disabled:cursor-not-allowed disabled:opacity-50;
+    @apply inline-flex h-11 items-center justify-center gap-2 rounded-lg bg-brand-600 px-5 text-base font-semibold text-white shadow-subtle transition-all duration-150 hover:bg-brand-700 active:translate-y-[0.5px] disabled:cursor-not-allowed disabled:opacity-50;
   }
 
   .btn-secondary {
-    @apply inline-flex h-10 items-center justify-center gap-2 rounded-lg border border-line bg-card px-4 text-sm font-medium text-ink shadow-subtle transition-all duration-150 hover:border-brand-600/50 hover:bg-surface active:translate-y-[0.5px] disabled:cursor-not-allowed disabled:opacity-50;
+    @apply inline-flex h-11 items-center justify-center gap-2 rounded-lg border border-line bg-card px-5 text-base font-medium text-ink shadow-subtle transition-all duration-150 hover:border-brand-600/50 hover:bg-surface active:translate-y-[0.5px] disabled:cursor-not-allowed disabled:opacity-50;
   }
 
   .btn-ghost {
-    @apply inline-flex h-9 items-center justify-center gap-1.5 rounded-lg px-3 text-sm font-medium text-body transition-colors duration-150 hover:bg-surface hover:text-ink disabled:cursor-not-allowed disabled:opacity-50;
+    @apply inline-flex h-10 items-center justify-center gap-2 rounded-lg px-3 text-base font-medium text-body transition-colors duration-150 hover:bg-surface hover:text-ink disabled:cursor-not-allowed disabled:opacity-50;
   }
 
   .btn-danger-ghost {
-    @apply inline-flex h-9 items-center justify-center gap-1.5 rounded-lg px-2.5 text-sm font-medium text-body transition-colors duration-150 hover:bg-red-50 hover:text-red-700;
+    @apply inline-flex h-10 items-center justify-center gap-2 rounded-lg px-3 text-base font-medium text-body transition-colors duration-150 hover:bg-red-50 hover:text-red-700;
   }
+
+  /* Form Labels */
 
   .field-label {
-    @apply mb-1.5 block text-sm font-semibold text-ink;
+    @apply mb-2 block text-base font-semibold text-ink;
   }
 
+  /* Form Inputs */
+
   .field-input {
-    @apply h-10 w-full rounded-lg border border-line bg-card px-3.5 text-sm text-ink placeholder:text-placeholder transition-colors duration-150 hover:border-slate-400 focus:border-brand-600 focus:outline-none focus:ring-2 focus:ring-brand-600/20 disabled:bg-surface disabled:text-muted;
+    @apply h-11 w-full rounded-lg border border-line bg-card px-4 text-base text-ink placeholder:text-placeholder transition-colors duration-150 hover:border-slate-400 focus:border-brand-600 focus:outline-none focus:ring-2 focus:ring-brand-600/20 disabled:bg-surface disabled:text-muted;
   }
 
   .field-select {
-    @apply h-10 w-full rounded-lg border border-line bg-card px-3.5 text-sm text-ink transition-colors duration-150 hover:border-slate-400 focus:border-brand-600 focus:outline-none focus:ring-2 focus:ring-brand-600/20;
+    @apply h-11 w-full rounded-lg border border-line bg-card px-4 text-base text-ink transition-colors duration-150 hover:border-slate-400 focus:border-brand-600 focus:outline-none focus:ring-2 focus:ring-brand-600/20;
   }
 
   .field-textarea {
-    @apply w-full rounded-lg border border-line bg-card px-3.5 py-3 text-sm leading-relaxed text-ink placeholder:text-placeholder transition-colors duration-150 hover:border-slate-400 focus:border-brand-600 focus:outline-none focus:ring-2 focus:ring-brand-600/20 resize-y;
+    @apply w-full rounded-lg border border-line bg-card px-4 py-3 text-base leading-relaxed text-ink placeholder:text-placeholder transition-colors duration-150 hover:border-slate-400 focus:border-brand-600 focus:outline-none focus:ring-2 focus:ring-brand-600/20 resize-y;
   }
+
+  /* Cards and Panels */
 
   .panel {
     @apply rounded-xl border border-line bg-card p-5 sm:p-6 shadow-subtle transition-colors duration-150;
@@ -271,14 +340,14 @@ input[type='checkbox'] {
   }
 
   .stat-card {
-    @apply rounded-lg border border-line bg-surface p-3.5 sm:p-4 transition-colors duration-150;
+    @apply rounded-lg border border-line bg-surface p-4 sm:p-5 transition-colors duration-150;
   }
 
   .stat-label {
-    @apply text-xs font-semibold text-muted;
+    @apply text-sm font-semibold text-muted;
   }
 
   .stat-value {
-    @apply mt-1 text-xl font-bold tracking-tight text-ink tabular-nums;
+    @apply mt-1 text-2xl font-bold tracking-tight text-ink tabular-nums;
   }
 }
